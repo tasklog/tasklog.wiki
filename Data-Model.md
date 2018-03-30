@@ -14,8 +14,10 @@
 ```js
 const task = {
   text,
+  userId,
   status: [
     'DEFAULT',
+    'COMPLETE',
     'MIGRATED_FORWARD',
     'MIGRATED_BACKWARD',
     'CANCELLED'
