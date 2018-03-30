@@ -7,7 +7,7 @@
   * Migrated Forward
   * Migrated Backward
   * Cancelled
-* isScheduled (true, false)
+* --isScheduled (true, false)--
 * Due Date (YYYY-MM-DD)
 * Scheduled Date (YYYY, MM, Week, YYYY-MM-DD)
 * Completed Date (YYYY-MM-DD)
