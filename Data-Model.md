@@ -10,3 +10,30 @@
 * Due Date (YYYY-MM-DD)
 * Scheduled Date (YYYY, MM, Week, YYYY-MM-DD)
 * Completed Date (YYYY-MM-DD)
+
+```js
+const task = {
+  text,
+  status: [
+    'DEFAULT',
+    'MIGRATED_FORWARD',
+    'MIGRATED_BACKWARD',
+    'CANCELLED'
+  ],
+  due: {
+    day,
+    month,
+    year
+  },
+  scheduled: {
+    day,
+    month,
+    year
+  },
+  completed: {
+    day,
+    month,
+    year
+  }
+}
+```
