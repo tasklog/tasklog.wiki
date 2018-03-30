@@ -8,3 +8,7 @@
 - Go over open issues
 - Talk about sign in flow
   - Use just Google? Makes it easier to integrate calendar.
+
+###
+- Setup more clear issues
+- Walked through google sign in coding process
